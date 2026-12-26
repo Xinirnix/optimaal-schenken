@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy | Optimaal schenken</title>
+<meta name="description" content="Welke gegevens deze rekentool gebruikt, waar ze blijven en welke rechten je hebt.">
+<link rel="canonical" href="https://xinirnix.github.io/optimaal-schenken/nl/privacy/">
+<link rel="alternate" hreflang="nl" href="https://xinirnix.github.io/optimaal-schenken/nl/privacy/">
+<link rel="alternate" hreflang="fr" href="https://xinirnix.github.io/optimaal-schenken/fr/privacy/">
+<link rel="alternate" hreflang="de" href="https://xinirnix.github.io/optimaal-schenken/de/privacy/">
+<link rel="alternate" hreflang="en" href="https://xinirnix.github.io/optimaal-schenken/en/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://xinirnix.github.io/optimaal-schenken/nl/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Optimaal schenken">
+<meta property="og:title" content="Privacy | Optimaal schenken">
+<meta property="og:description" content="Welke gegevens deze rekentool gebruikt, waar ze blijven en welke rechten je hebt.">
+<meta property="og:url" content="https://xinirnix.github.io/optimaal-schenken/nl/privacy/">
+<meta property="og:locale" content="nl_BE">
+<meta property="og:image" content="https://xinirnix.github.io/optimaal-schenken/og-nl.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/optimaal-schenken/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/optimaal-schenken/fonts/inter-tight-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(/optimaal-schenken/fonts/inter-latin-400-normal.woff2) format("woff2")}@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(/optimaal-schenken/fonts/inter-latin-500-normal.woff2) format("woff2")}@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(/optimaal-schenken/fonts/inter-latin-600-normal.woff2) format("woff2")}@font-face{font-family:"Inter Tight";font-weight:600;font-display:swap;src:url(/optimaal-schenken/fonts/inter-tight-latin-600-normal.woff2) format("woff2")}
+:root{color-scheme:light!important;--bg:light-dark(#fff,#16191c);--panel:light-dark(#d5dbe0,#23282d);--field:light-dark(#fff,#16191c);--ink:light-dark(#101316,#f2f4f5);--soft:light-dark(#4a545c,#aeb7be);--line:light-dark(#b3bcc3,#414a52);--niet:light-dark(#e8251a,#f0483e);--hand:light-dark(#0a5cff,#4d86ff);--notaris:#b87500;--mix:light-dark(#00876c,#00a886);--vast:light-dark(#a02bb8,#c25bd6);--dark:light-dark(#101316,#0b0d0f)}
+:root[data-look=dark]{color-scheme:dark!important}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(32px,4vw,46px)}h2{font-size:clamp(26px,3vw,34px)}h3{font-size:19px;line-height:1.2}
+p{margin:0;max-width:68ch}
+.in{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+header{background:var(--dark);color:#fff;padding-block:28px}
+header p{color:#c4ccd2;margin-top:8px}
+.toolwrap{background:linear-gradient(90deg,var(--panel) 50%,var(--bg) 50%)}
+.toolwrap .in{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr)}
+form{background:var(--panel);padding:28px 28px 36px 0;display:grid;gap:26px;align-content:start}
+.out{background:var(--bg);padding:28px 0 36px 40px}
+.stick{display:grid;gap:24px}.out .if{display:grid;gap:14px;margin-top:14px;border-top:1px solid var(--line);padding-top:30px}.out h2{font-size:26px}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:12px}
+legend{font:600 19px/1.2 "Inter Tight",Inter,sans-serif;padding:0;margin-bottom:10px}
+label,.lab{display:grid;gap:4px;font-size:14px;font-weight:500;align-content:end}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+input:not([type=checkbox],[type=radio],[type=range]),select{width:100%;height:44px;border:1px solid var(--line);border-radius:4px;background:var(--field);color:var(--ink);font:500 16px Inter,sans-serif;padding:0 12px;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:32px;margin:0;accent-color:var(--niet)}
+:focus-visible{outline:3px solid var(--hand);outline-offset:2px}
+.eu{position:relative;display:block}.eu input{padding-left:30px!important}.eu::before{content:"€";position:absolute;left:12px;top:10px;color:var(--soft)}
+.pc{position:relative;display:block}.pc::after{content:"%";position:absolute;right:12px;top:10px;color:var(--soft)}
+.chk{display:flex;gap:10px;align-items:center;min-height:44px;font-size:15px;cursor:pointer}
+.chk input{width:22px;height:22px;flex:none;accent-color:var(--hand);margin:0}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--field)}
+.seg label{position:relative;display:grid;place-items:center;text-align:center;align-content:center;min-height:44px;padding:4px 6px;cursor:pointer;font-size:14px;line-height:1.2}
+.seg input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.seg label:has(:checked){background:var(--ink);color:var(--bg)}
+.seg label:has(:focus-visible){outline:3px solid var(--hand);outline-offset:-3px}
+.prop{background:var(--field);border-radius:4px;padding:14px;display:grid;gap:10px}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:4px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+button.x{border:0;padding:0 4px;text-decoration:underline;justify-self:start}
+.hint{font-size:14px;color:var(--soft)}
+details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+summary::-webkit-details-marker{display:none}summary::before{content:"+";width:22px;font-size:20px;font-weight:500}details[open]>summary::before{content:"\2212"}details>div{display:grid;gap:12px;padding-top:6px}
+.big{font-size:clamp(56px,8.4vw,112px);line-height:.95;font-variant-numeric:tabular-nums;letter-spacing:-.035em;white-space:nowrap}
+.lead{font-size:18px;margin-top:10px}
+.bars{display:grid;gap:14px}
+.bar{display:grid;gap:5px}.bar div:first-child{display:flex;justify-content:space-between;gap:12px;font-weight:500}
+.bar b{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bar i{display:block;height:22px;border-radius:0 4px 4px 0;min-width:3px}
+.do{background:var(--dark);color:#fff;padding:22px;border-radius:4px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px}.do button.x{color:#fff;min-height:32px;font-size:14px;padding:0}
+.do strong{display:block;font:600 clamp(23px,2.5vw,32px)/1.1 "Inter Tight",Inter,sans-serif;font-variant-numeric:tabular-nums}
+.do span{font-size:14px;color:#c4ccd2;display:block;margin-top:5px}
+.do span:first-child{margin:0 0 5px}
+.tip{border:1px solid var(--line);border-radius:4px;padding:14px 16px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.tip p{flex:1 1 300px;font-size:15px}.tip[hidden],.tip [hidden]{display:none}#sharelink{flex:1 1 100%}
+section{padding-block:clamp(36px,5vw,64px)}section.alt{background:var(--panel)}
+section .in{display:grid;gap:20px}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px}.key svg{display:inline-block;width:30px;height:8px;margin-right:8px;vertical-align:middle}
+.chart{position:relative}svg{display:block;width:100%;height:340px;touch-action:pan-y}
+svg text{fill:var(--soft);font:13px Inter,sans-serif;font-variant-numeric:tabular-nums}
+#pop{position:absolute;top:8px;background:var(--dark);color:#fff;border-radius:4px;padding:10px 12px;font-size:14px;pointer-events:none;white-space:nowrap;display:grid;gap:2px}#pop[hidden]{display:none}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:15px}
+th{font-weight:600;font-size:14px;text-align:right;vertical-align:bottom}td{text-align:right}th,td{padding:10px 8px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left;padding-left:0}
+.ev td{font-weight:600}
+.death{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px}
+dl{margin:12px 0 0;display:grid;grid-template-columns:1fr auto;gap:0;font-variant-numeric:tabular-nums}dt,dd{margin:0;padding:8px 0;border-top:1px solid var(--line)}dd{text-align:right;font-weight:600}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:28px 40px}
+.rules p,.rules li{font-size:15px;margin-top:6px}ul{margin:0;padding-left:18px}a{color:inherit;text-underline-offset:3px}
+#mini{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;bottom:0;background:var(--dark);color:#fff;padding:12px max(16px,calc((100vw - 1240px)/2 + 40px)) calc(12px + env(safe-area-inset-bottom,0px));z-index:3}#mini b{font:600 24px "Inter Tight",Inter,sans-serif;font-variant-numeric:tabular-nums}
+@media(max-width:900px){.toolwrap{background:none}.toolwrap .in{grid-template-columns:minmax(0,1fr);padding:0}.out{display:contents}.stick{order:-1;padding:24px clamp(16px,4vw,40px) 30px}.out .if{margin:0;border:0;padding:32px clamp(16px,4vw,40px) 8px}form{padding:28px clamp(16px,4vw,40px) 36px}}
+@media(max-width:600px){#pop{position:static;margin-top:8px}.do{grid-template-columns:minmax(0,1fr);gap:16px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--soft);font-weight:400}.stack td:first-child{font-weight:600;font-size:17px}.stack td:first-child::before{content:none}.stack td.z{display:none}svg{height:300px}}
+.steps{margin:0;padding-left:22px;display:grid;gap:4px}.gd{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:28px 40px;align-items:start}.gdf,.gdp{display:grid;gap:14px}.gdb{display:flex;flex-wrap:wrap;gap:12px}
+.paper{background:#fff;color:#111;border:1px solid var(--line);padding:clamp(18px,4vw,44px);display:grid;gap:12px;font-size:15px;overflow-wrap:anywhere}.paper h3{font-size:22px}.paper h4{margin:8px 0 0;font-size:16px}.paper .b{padding-left:16px;text-indent:-12px}.paper .g{padding:10px 0 56px}
+@media(max-width:600px){.seg.four{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.gd{grid-template-columns:minmax(0,1fr)}}
+.top{display:flex;gap:12px;justify-content:space-between;align-items:center;margin:-14px 0 14px}.top .langs{margin:0 0 0 -10px}#look{flex:none;display:flex;gap:2px;padding:3px;border:1px solid #7b868f;border-radius:4px;background:none;color:#c4ccd2}#look span{display:grid;place-items:center;width:40px;height:36px;border-radius:2px}#look svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}:root:not([data-look=dark]) #look .sun,:root[data-look=dark] #look .moon{background:#fff;color:#101316}
+@media(max-width:600px){.langs>*{font-size:0!important}.langs>*::after{content:attr(lang);text-transform:uppercase;font-size:15px}}
+.langs{display:flex;flex-wrap:wrap;gap:4px;margin:-10px 0 14px -10px}.langs button,.langs a{border:0;color:#c4ccd2;padding:0 10px;font-weight:500}.langs a{display:flex;align-items:center;min-height:44px;font-size:15px;text-decoration:none}.langs [aria-pressed=true],.langs [aria-current]{color:#fff;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+</style><script>/* Licht, tenzij je zelf donker koos */try{if(localStorage.getItem('optimaal-schenken-opmaak')==='dark')document.documentElement.dataset.look='dark'}catch{}</script></head><body>
+<header><div class="in"><nav class="langs" aria-label="Taal"><a href="/optimaal-schenken/nl/privacy/" hreflang="nl" lang="nl" aria-current="page">Nederlands</a><a href="/optimaal-schenken/fr/privacy/" hreflang="fr" lang="fr">Français</a><a href="/optimaal-schenken/de/privacy/" hreflang="de" lang="de">Deutsch</a><a href="/optimaal-schenken/en/privacy/" hreflang="en" lang="en">English</a></nav><h1>Privacy</h1></div></header>
+<main><section><div class="in"><div><h2 style="font-size:24px;margin-bottom:8px">Wat je invult</h2><p>De berekening gebeurt in je eigen browser. Wat je invult over je gezin en vermogen wordt niet naar ons verstuurd. Je browser bewaart die cijfers en je keuze voor licht of donker op je eigen toestel, zodat ze er de volgende keer nog staan. Je wist ze door de sitegegevens in je browser te verwijderen. Maak je een deellink, dan staan je cijfers in die link, zonder namen. Wie de link krijgt, kan ze zien.</p></div><div><h2 style="font-size:24px;margin-bottom:8px">Namen en adressen</h2><p>Namen en adressen in het schenkingsdocument worden niet bewaard en niet verstuurd. Ze verdwijnen als je de pagina sluit.</p></div><div><h2 style="font-size:24px;margin-bottom:8px">Cookies en hosting</h2><p>We gebruiken geen cookies of advertenties. We tellen bezoeken met GoatCounter. Dat krijgt de bekeken pagina, de site waar je vandaan komt, je browser en je schermgrootte, maar niet de cijfers die je invult. Het bedrijf dat de site host, verwerkt zoals bij elke website tijdelijk technische gegevens zoals je IP-adres.</p></div><div><h2 style="font-size:24px;margin-bottom:8px">Je rechten en contact</h2><p>Verantwoordelijk voor deze site: Xinirnix. Voor vragen, of om je gegevens in te kijken of te laten wissen, neem je contact op via <a href="https://github.com/Xinirnix/optimaal-schenken/issues">github.com/Xinirnix/optimaal-schenken/issues</a>. Je kunt ook een klacht indienen bij de Gegevensbeschermingsautoriteit: <a href="https://www.gegevensbeschermingsautoriteit.be">www.gegevensbeschermingsautoriteit.be</a>.</p></div></div></section></main>
+<footer style="background:var(--dark);color:#c4ccd2;padding-block:24px"><div class="in"><a href="/optimaal-schenken/nl/">Optimaal schenken</a> · <a href="/optimaal-schenken/nl/privacy/">Privacy</a><p id="visits" hidden style="margin:10px 0 0"></p><script>fetch('https://xinirnix.goatcounter.com/counter/%2Foptimaal-schenken.json').then(r=>r.ok?r.json():null).then(j=>{if(!j)return;const n=+String(j.count).replace(/\D/g,''),e=document.getElementById('visits');if(n){e.textContent="{a} bezoekers sinds de lancering".replace('{a}',n.toLocaleString('nl-BE'));e.hidden=false}}).catch(()=>{})</script><script data-goatcounter="https://xinirnix.goatcounter.com/count" data-goatcounter-settings='{"path":"/optimaal-schenken"}' async src="https://gc.zgo.at/count.js"></script></div></footer></body></html>

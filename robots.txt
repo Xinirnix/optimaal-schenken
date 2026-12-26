@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xinirnix.github.io/optimaal-schenken/sitemap.xml
